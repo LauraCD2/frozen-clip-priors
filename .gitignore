@@ -1,3 +1,22 @@
+# custom rules
+ckpts/
+measurements/
+datasets/
+solutions/
+bsds500_data/
+results_bsds500/
+results/
+trained_models/
+tmp/
+div2k_data/
+visual_results/
+mats/
+mats_deblurring/
+
+
+# Evitar subir la carpeta de datos MNIST descargada por torchvision
+mnist_data/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

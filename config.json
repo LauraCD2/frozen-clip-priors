@@ -1,0 +1,30 @@
+{
+  "demosaicing": {
+    "0.01": {
+      "stepsize": 7.0,
+      "g_param": 1.0,
+      "lambda": 1.0,
+      "max_iter": 2
+    },
+    "0.05": {
+      "stepsize": 7.0,
+      "g_param": 1.0,
+      "lambda": 1.0,
+      "max_iter": 2
+    }
+  },
+  "deblurring": {
+    "0.01": {
+      "stepsize": 1.0,
+      "g_param": 1.0,
+      "lambda": 1.0,
+      "max_iter": 3
+    },
+    "0.05": {
+      "stepsize": 1.0,
+      "g_param": 1.0,
+      "lambda": 1.0,
+      "max_iter": 3
+    }
+  }
+}
